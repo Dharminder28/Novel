@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Find answers to common questions about reading and writing on Lumina." />
+  <title>FAQ — Lumina</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    body { font-family: 'Space Grotesk', sans-serif; background:#f5f0eb; }
+    .faq-acc .accordion-button:not(.collapsed) { background:#c8f135; color:#1a0a2e; box-shadow:none; }
+    .faq-acc .accordion-button:focus { box-shadow:none; }
+    .faq-acc .accordion-button { font-weight:700; background:#f5f0eb; color:#1a0a2e; border: 2px solid #1a0a2e; border-bottom: 0; }
+    .faq-acc .accordion-item { border:none; background:transparent; margin-bottom:.75rem; }
+    .faq-acc .accordion-collapse { border: 2px solid #1a0a2e; border-top: 0; border-radius: 0 0 12px 12px; background: white; }
+    .faq-acc .accordion-item:last-child .accordion-collapse { border-bottom: 2px solid #1a0a2e; }
+    .faq-acc .accordion-button { border-radius: 12px 12px 0 0 !important; }
+    .faq-acc .accordion-button.collapsed { border-bottom: 2px solid #1a0a2e; border-radius: 12px !important; }
+    .navbar { z-index: 1100 !important; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top border-bottom border-dark border-2" style="background:#1a0a2e; z-index: 1100 !important;">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3 text-white" href="../index.html"><span class="text-warning">✦</span> Lumina</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-2 text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto ms-3 gap-1 mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="browse.html">Browse</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="about.html">About</a></li>
+      </ul>
+      <a href="browse.html" class="btn btn-sm fw-bold px-4 rounded-pill" style="background:#c8f135;color:#1a0a2e;">Browse All</a>
+    </div>
+  </div>
+</nav>
+
+<div class="py-5 border-bottom border-dark border-2" style="background:#ff6b8a;">
+  <div class="container py-4 text-center">
+    <h1 class="fw-bold mb-3" style="font-size:3.5rem;color:#2b0a1a;">Questions? <span style="text-decoration: underline;">Answered.</span></h1>
+    <p class="fs-5 max-auto" style="max-width:600px;color:#2b0a1a;">Everything you need to know about reading, writing, and surviving the wild worlds of Lumina.</p>
+  </div>
+</div>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion faq-acc" id="faqPageAccordion">
+
+          <!-- FAQ 1: Free -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">
+                Is Lumina actually free to read?
+              </button>
+            </h2>
+            <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqPageAccordion">
+              <div class="accordion-body text-secondary">
+                Yes. 100%. We believe great writing shouldn't be trapped behind a paywall. All stories are free to read. We sustain the platform through optional author tips and premium tools for professional writers.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2: Publishing -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">
+                Can I publish my own story today?
+              </button>
+            </h2>
+            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqPageAccordion">
+              <div class="accordion-body text-secondary">
+                Absolutely! Hit the "Start Writing" button, set up your profile, and you can upload your first chapter in minutes. There is no editorial approval process for standard publishing.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3: Rights -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">
+                Do I keep the rights to my work?
+              </button>
+            </h2>
+            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqPageAccordion">
+              <div class="accordion-body text-secondary">
+                Yes. You own your words. Lumina is a platform, not a publisher. You retain 100% of your intellectual property rights and can remove your work at any time.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4: Mature Content -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">
+                What is the policy on 18+ / Mature content?
+              </button>
+            </h2>
+            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqPageAccordion">
+              <div class="accordion-body text-secondary">
+                We allow a wide range of mature and erotic content, provided it is properly tagged. However, we have strict rules against non-consensual sexual content, hate speech, or the glorification of illegal acts involving minors. Check our community guidelines for full details.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5: Featured -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5">
+                How do I get my story featured on the homepage?
+              </button>
+            </h2>
+            <div id="f5" class="accordion-collapse collapse" data-bs-parent="#faqPageAccordion">
+              <div class="accordion-body text-secondary">
+                Our features are hand-picked by our founder and small editorial team. We look for unique voices, consistent upload schedules, and high engagement from readers. Just keep writing — we're always looking.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6: Editing -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f6">
+                Can I edit my chapters after publishing?
+              </button>
+            </h2>
+            <div id="f6" class="accordion-collapse collapse" data-bs-parent="#faqPageAccordion">
+              <div class="accordion-body text-secondary">
+                Yes, you can edit your content anytime. Readers will see the latest version immediately.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-5 border-top border-dark border-2" style="background:#1a0a2e;">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <h4 class="fw-bold text-white mb-3"><span class="text-warning">✦</span> Lumina</h4>
+        <p style="color:#b8a9d8;">A home for bold stories, wild worlds, and readers who don't fit in boxes.</p>
+      </div>
+              <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3" style="color:#c8f135;">Explore</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="../index.html" class="text-decoration-none" style="color:#b8a9d8;">Home</a></li>
+            <li class="mb-2"><a href="browse.html" class="text-decoration-none" style="color:#b8a9d8;">Browse</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none" style="color:#b8a9d8;">About</a></li>
+            <li class="mb-2"><a href="authors.html" class="text-decoration-none" style="color:#b8a9d8;">Authors</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3" style="color:#ff6b8a;">Help</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="faq.html" class="text-decoration-none" style="color:#b8a9d8;">FAQ</a></li>
+            <li class="mb-2"><a href="contact.html" class="text-decoration-none" style="color:#b8a9d8;">Contact</a></li>
+            <li class="mb-2"><a href="privacy.html" class="text-decoration-none" style="color:#b8a9d8;">Privacy</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="border-top border-secondary pt-4 text-center" style="color:#b8a9d8;">
+      &copy; 2026 Lumina Novels · Built by <strong style="color:#c8f135;">Dharmendra</strong> · Solo Developer
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

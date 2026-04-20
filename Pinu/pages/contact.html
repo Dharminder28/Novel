@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with the Lumina team for support, feedback, or collaborations." />
+  <title>Contact — Lumina</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    body { 
+      font-family: 'Space Grotesk', sans-serif; 
+      background:#1a0a2e;
+      color: #b8a9d8;
+    }
+    .contact-container {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(200, 241, 53, 0.1);
+    }
+    .form-control {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid rgba(184, 169, 216, 0.2);
+      color: white;
+      border-radius: 12px;
+      padding: 12px 18px;
+    }
+    .form-control:focus {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: #c8f135;
+      color: white;
+      box-shadow: none;
+    }
+    .form-label { font-weight: 600; color: #c8f135; }
+    .navbar { z-index: 1100 !important; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top border-bottom border-dark border-2" style="background:#1a0a2e; z-index: 1100 !important;">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3 text-white" href="../index.html"><span class="text-warning">✦</span> Lumina</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-2 text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto ms-3 gap-1 mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="browse.html">Browse</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="about.html">About</a></li>
+      </ul>
+      <a href="browse.html" class="btn btn-sm fw-bold px-4 rounded-pill" style="background:#c8f135;color:#1a0a2e;">Browse All</a>
+    </div>
+  </div>
+</nav>
+
+<div class="py-5">
+  <div class="container py-5">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <h1 class="fw-bold text-white display-4 mb-4">Let's <span style="color:#c8f135;">Talk</span></h1>
+        <p class="fs-5 mb-5" style="color:#b8a9d8;">Found a bug? Want to feature your novel? Or just want to tell Dharmendra he's doing a good job? We're all ears.</p>
+        
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <div class="rounded-circle d-flex align-items-center justify-content-center border border-secondary" style="width:48px;height:48px;background:rgba(255,255,255,0.05);">
+            <i class="bi bi-envelope-fill text-warning"></i>
+          </div>
+          <div>
+            <div class="small fw-bold text-uppercase opacity-50">Email Us</div>
+            <div class="fw-bold text-white">hello@luminanovels.com</div>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <div class="rounded-circle d-flex align-items-center justify-content-center border border-secondary" style="width:48px;height:48px;background:rgba(255,255,255,0.05);">
+            <i class="bi bi-discord text-info"></i>
+          </div>
+          <div>
+            <div class="small fw-bold text-uppercase opacity-50">Community</div>
+            <div class="fw-bold text-white">discord.gg/lumina-weirdos</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 offset-lg-1">
+        <div class="p-5 rounded-4 contact-container">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" placeholder="John Doe">
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="john@example.com">
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Topic</label>
+              <select class="form-select form-control">
+                <option>General Feedback</option>
+                <option>Author Inquiry</option>
+                <option>Report a Bug</option>
+                <option>Partnership</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label class="form-label">Your Message</label>
+              <textarea class="form-control" rows="5" placeholder="Tell us everything..."></textarea>
+            </div>
+            <button class="btn btn-lg fw-bold rounded-pill w-100 py-3" style="background:#c8f135;color:#1a0a2e;">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-5 border-top border-dark border-2" style="background:#1a0a2e;">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <h4 class="fw-bold text-white mb-3"><span class="text-warning">✦</span> Lumina</h4>
+        <p style="color:#b8a9d8;">A home for bold stories, wild worlds, and readers who don't fit in boxes.</p>
+      </div>
+              <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3" style="color:#c8f135;">Explore</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="../index.html" class="text-decoration-none" style="color:#b8a9d8;">Home</a></li>
+            <li class="mb-2"><a href="browse.html" class="text-decoration-none" style="color:#b8a9d8;">Browse</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none" style="color:#b8a9d8;">About</a></li>
+            <li class="mb-2"><a href="authors.html" class="text-decoration-none" style="color:#b8a9d8;">Authors</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3" style="color:#ff6b8a;">Help</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="faq.html" class="text-decoration-none" style="color:#b8a9d8;">FAQ</a></li>
+            <li class="mb-2"><a href="contact.html" class="text-decoration-none" style="color:#b8a9d8;">Contact</a></li>
+            <li class="mb-2"><a href="privacy.html" class="text-decoration-none" style="color:#b8a9d8;">Privacy</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="border-top border-secondary pt-4 text-center" style="color:#b8a9d8;">
+      &copy; 2026 Lumina Novels · Built by <strong style="color:#c8f135;">Dharmendra</strong> · Solo Developer
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the bold voices behind Lumina's most captivating stories." />
+  <title>Authors — Lumina</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    body { font-family: 'Space Grotesk', sans-serif; background:#f5f0eb; }
+    .author-card { transition: transform 0.22s ease, box-shadow 0.22s ease; border: 2px solid #1a0a2e; }
+    .author-card:hover { transform: translateY(-8px); box-shadow: 10px 10px 0 #1a0a2e !important; }
+    .avatar-circle { width: 80px; height: 80px; font-size: 2rem; }
+    .featured-badge { background: #c8f135; color: #1a0a2e; }
+    .navbar { z-index: 1100 !important; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top border-bottom border-dark border-2" style="background:#1a0a2e; z-index: 1100 !important;">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3 text-white" href="../index.html"><span class="text-warning">✦</span> Lumina</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-2 text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto ms-3 gap-1 mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill active" href="browse.html">Browse</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold px-3 py-2 rounded-pill" href="about.html">About</a></li>
+      </ul>
+      <a href="browse.html" class="btn btn-sm fw-bold px-4 rounded-pill" style="background:#c8f135;color:#1a0a2e;">Browse All</a>
+    </div>
+  </div>
+</nav>
+
+<div class="py-5 border-bottom border-dark border-2" style="background:#1a0a2e;">
+  <div class="container py-4 text-center">
+    <h1 class="fw-bold text-white display-4 mb-3">Meet the <span style="color:#c8f135;">Architects</span></h1>
+    <p style="color:#b8a9d8;" class="fs-5 max-auto" style="max-width:700px;">The weavers of worlds, the poets of the pitch-black, and the hearts behind the high-heat romance.</p>
+  </div>
+</div>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Evelyn R. Thorne -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 rounded-4 author-card h-100 bg-white">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle fw-bold d-flex align-items-center justify-content-center border-2 border-dark avatar-circle flex-shrink-0" style="background:#c8f135;color:#1a0a2e;">E</div>
+            <div>
+              <h5 class="fw-bold mb-0">Evelyn R. Thorne</h5>
+              <small class="fw-bold text-uppercase" style="color:#7c3aed;">Fantasy · High Magic</small>
+            </div>
+          </div>
+          <p class="small text-secondary mb-4">Obsessed with found families and intricate magic systems that come with a cost. Author of the viral hit 'Echoes of Aetheria'.</p>
+          <div class="d-flex justify-content-between border-top pt-3">
+            <small class="fw-bold">12 Novels</small>
+            <small class="fw-bold">2.1M Reads</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arthur Blackwood -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 rounded-4 author-card h-100 bg-white">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle fw-bold d-flex align-items-center justify-content-center border-2 border-dark avatar-circle flex-shrink-0" style="background:#ff6b8a;color:#2b0a1a;">A</div>
+            <div>
+              <h5 class="fw-bold mb-0">Arthur Blackwood</h5>
+              <small class="fw-bold text-uppercase" style="color:#dc2626;">Mystery · Noir</small>
+            </div>
+          </div>
+          <p class="small text-secondary mb-4">Writes best at 3 AM with a cold cup of coffee. Specializes in atmospheric puzzles and detectives who have seen too much.</p>
+          <div class="d-flex justify-content-between border-top pt-3">
+            <small class="fw-bold">8 Novels</small>
+            <small class="fw-bold">1.4M Reads</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Evelyn Reed -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 rounded-4 author-card h-100 bg-white">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle fw-bold d-flex align-items-center justify-content-center border-2 border-dark avatar-circle flex-shrink-0" style="background:#ff7c2a;color:#0a1f2b;">E</div>
+            <div>
+              <h5 class="fw-bold mb-0">Evelyn Reed</h5>
+              <small class="fw-bold text-uppercase" style="color:#0284c7;">Sci-Fi · Cyberpunk</small>
+            </div>
+          </div>
+          <p class="small text-secondary mb-4">A former tech analyst who turned her fears about AI into gripping speculative fiction. Exploring the intersection of metal and mind.</p>
+          <div class="d-flex justify-content-between border-top pt-3">
+            <small class="fw-bold">5 Novels</small>
+            <small class="fw-bold">3.2M Reads</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sloane Knight -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 rounded-4 author-card h-100 bg-white">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle fw-bold d-flex align-items-center justify-content-center border-2 border-dark avatar-circle flex-shrink-0" style="background:#ec4899;color:white;">S</div>
+            <div>
+              <h5 class="fw-bold mb-0">SK ELWOOD</h5>
+              <small class="fw-bold text-uppercase" style="color:#db2777;">Erotica · Romance</small>
+            </div>
+          </div>
+          <p class="small text-secondary mb-4">High-heat romance with a focus on forbidden power dynamics and razor-sharp dialogue. Known for the best-selling 'Office Hours'.</p>
+          <div class="d-flex justify-content-between border-top pt-3">
+            <small class="fw-bold">15 Novels</small>
+            <small class="fw-bold">4.8M Reads</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Isolde Maren -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 rounded-4 author-card h-100 bg-white">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle fw-bold d-flex align-items-center justify-content-center border-2 border-dark avatar-circle flex-shrink-0" style="background:#7c3aed;color:white;">I</div>
+            <div>
+              <h5 class="fw-bold mb-0">Isolde Maren</h5>
+              <small class="fw-bold text-uppercase" style="color:#5b21b6;">Dark Fantasy · Erotic</small>
+            </div>
+          </div>
+          <p class="small text-secondary mb-4">Gothic atmosphere and morally grey demon kings. Isolde's stories push the limits of desire and darkness.</p>
+          <div class="d-flex justify-content-between border-top pt-3">
+            <small class="fw-bold">7 Novels</small>
+            <small class="fw-bold">5.1M Reads</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mara Voss -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 rounded-4 author-card h-100 bg-white">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle fw-bold d-flex align-items-center justify-content-center border-2 border-dark avatar-circle flex-shrink-0" style="background:#be185d;color:white;">M</div>
+            <div>
+              <h5 class="fw-bold mb-0">Mara Voss</h5>
+              <small class="fw-bold text-uppercase" style="color:#9d174d;">Dark Romance · Mafia</small>
+            </div>
+          </div>
+          <p class="small text-secondary mb-4">Captivity, debts, and dangerous love. Mara excels at high-stakes emotional tension that leaves readers breathless.</p>
+          <div class="d-flex justify-content-between border-top pt-3">
+            <small class="fw-bold">9 Novels</small>
+            <small class="fw-bold">2.9M Reads</small>
+          </div>
+        </div>
+      </div>
+      
+      <!-- More Authors can be added here -->
+    </div>
+    
+    <div class="text-center mt-5">
+      <p class="fw-bold mb-3">Want to join them?</p>
+      <a href="#" class="btn btn-lg fw-bold border-2 border-dark rounded-pill px-5" style="background:#c8f135;color:#1a0a2e;">Start Writing Today</a>
+    </div>
+  </div>
+</section>
+
+<footer class="py-5 border-top border-dark border-2" style="background:#1a0a2e;">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <h4 class="fw-bold text-white mb-3"><span class="text-warning">✦</span> Lumina</h4>
+        <p style="color:#b8a9d8;">A home for bold stories, wild worlds, and readers who don't fit in boxes.</p>
+      </div>
+              <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3" style="color:#c8f135;">Explore</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="../index.html" class="text-decoration-none" style="color:#b8a9d8;">Home</a></li>
+            <li class="mb-2"><a href="browse.html" class="text-decoration-none" style="color:#b8a9d8;">Browse</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none" style="color:#b8a9d8;">About</a></li>
+            <li class="mb-2"><a href="authors.html" class="text-decoration-none" style="color:#b8a9d8;">Authors</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold mb-3" style="color:#ff6b8a;">Help</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="faq.html" class="text-decoration-none" style="color:#b8a9d8;">FAQ</a></li>
+            <li class="mb-2"><a href="contact.html" class="text-decoration-none" style="color:#b8a9d8;">Contact</a></li>
+            <li class="mb-2"><a href="privacy.html" class="text-decoration-none" style="color:#b8a9d8;">Privacy</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="border-top border-secondary pt-4 text-center" style="color:#b8a9d8;">
+      &copy; 2026 Lumina Novels · Built by <strong style="color:#c8f135;">Dharmendra</strong> · Solo Developer
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
